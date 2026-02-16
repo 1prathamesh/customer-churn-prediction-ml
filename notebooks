@@ -1,0 +1,11 @@
+# Notebooks
+
+This folder contains Jupyter notebooks used for exploratory data analysis, feature engineering, model building, and evaluation for the Customer Churn Prediction project.
+
+The primary notebook includes:
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature engineering
+- Model training (Logistic Regression & Random Forest)
+- Model evaluation and comparison
+- Business insights and retention strategy recommendations
